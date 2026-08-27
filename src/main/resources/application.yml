@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: cms-learning
+  datasource:
+    url: ${DB_URL:jdbc:mysql://127.0.0.1:3307/cms_learning?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai}
+    username: ${DB_USERNAME:cms_app}
+    password: ${DB_PASSWORD:CmsApp_2026!}
+
+server:
+  port: 8080
